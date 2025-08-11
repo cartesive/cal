@@ -1,0 +1,14 @@
+node_modules/
+*.log
+*.swp
+*.swo
+*~
+.DS_Store
+.npm
+.env
+coverage/
+.nyc_output/
+dist/
+build/
+.vscode/
+.idea/

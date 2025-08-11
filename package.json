@@ -1,0 +1,35 @@
+{
+  "name": "@cartesive/cal",
+  "version": "1.0.0",
+  "description": "A Node.js implementation of the Unix 'cal' command for displaying calendars",
+  "main": "cal.js",
+  "bin": {
+    "cal": "./cal.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "calendar",
+    "cal",
+    "unix",
+    "cli",
+    "command-line",
+    "date",
+    "month",
+    "year"
+  ],
+  "author": "Duncan Macneil <duncan@cartesive.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cartesive/cal.git"
+  },
+  "bugs": {
+    "url": "https://github.com/cartesive/cal/issues"
+  },
+  "homepage": "https://github.com/cartesive/cal#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
